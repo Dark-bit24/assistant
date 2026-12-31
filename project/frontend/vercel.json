@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!api/|Cove-Setup\\.exe$|favicon\\.ico$|favicon\\.svg$|manifest\\.json$|pwa-.*\\.png$|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
